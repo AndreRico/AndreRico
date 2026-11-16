@@ -7,12 +7,16 @@ project:
     - "*.md"
     - "!README.md"
     - "!adr/"
+  resources:
+    - og-card.png
 
 lang: en
 
 website:
   title: "Andre Garon Rico"
   site-url: https://andrerico.github.io/AndreRico/
+  description: "Financial data platforms and large-scale data engineering: SAP BW, FP&A systems, Anaplan, Python, SQL, PostgreSQL, AWS."
+  image: og-card.png
   repo-url: https://github.com/AndreRico/AndreRico
   repo-actions: [source]
   open-graph: true
